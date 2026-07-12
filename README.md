@@ -1,4 +1,4 @@
-# Antigravity Real-Time Chat Monorepo
+# Real-Time Chat Monorepo
 
 A production-quality, real-time chat application featuring a Node.js + Socket.io + Express backend and an Expo-managed React Native mobile client.
 
